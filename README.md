@@ -1,0 +1,2 @@
+# SEM-CUBAL
+O SEM-CUBAL é um projecto ESTATÍSTICO
